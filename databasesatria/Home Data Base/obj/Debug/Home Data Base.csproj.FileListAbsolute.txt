@@ -1,0 +1,10 @@
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\bin\Debug\Home Data Base.exe.config
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\bin\Debug\Home Data Base.exe
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\bin\Debug\Home Data Base.pdb
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home Data Base.csproj.AssemblyReference.cache
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home_Data_Base.Form1.resources
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home_Data_Base.Properties.Resources.resources
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home Data Base.csproj.GenerateResource.cache
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home Data Base.csproj.CoreCompileInputs.cache
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home Data Base.exe
+C:\Visual Comunity\Database satria\databasesatria\Home Data Base\obj\Debug\Home Data Base.pdb

@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "databasesatria", "databasesatria\databasesatria.csproj", "{336A12B5-5F69-45F1-9036-94E268003DD8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Home Data Base", "Home Data Base\Home Data Base.csproj", "{D501F61D-5DD2-470A-8BC2-715B4D2E180D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginDataBase", "LoginDataBase\LoginDataBase.csproj", "{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Menu DataBase", "Menu DataBase\Menu DataBase.csproj", "{17F572E8-0C8C-4A19-94C1-79F1228883D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tokodatabase", "tokodatabase\tokodatabase.csproj", "{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "game 2d ksatriyau", "game 2d ksatriyau\game 2d ksatriyau.csproj", "{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{336A12B5-5F69-45F1-9036-94E268003DD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{336A12B5-5F69-45F1-9036-94E268003DD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{336A12B5-5F69-45F1-9036-94E268003DD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{336A12B5-5F69-45F1-9036-94E268003DD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D501F61D-5DD2-470A-8BC2-715B4D2E180D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D501F61D-5DD2-470A-8BC2-715B4D2E180D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D501F61D-5DD2-470A-8BC2-715B4D2E180D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D501F61D-5DD2-470A-8BC2-715B4D2E180D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17F572E8-0C8C-4A19-94C1-79F1228883D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17F572E8-0C8C-4A19-94C1-79F1228883D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17F572E8-0C8C-4A19-94C1-79F1228883D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17F572E8-0C8C-4A19-94C1-79F1228883D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {15A2B35F-F69E-4871-B011-BAE4271628B4}
+	EndGlobalSection
+EndGlobal

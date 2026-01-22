@@ -1,0 +1,10 @@
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\bin\Debug\game 2d ksatriyau.exe.config
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\bin\Debug\game 2d ksatriyau.exe
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\bin\Debug\game 2d ksatriyau.pdb
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game 2d ksatriyau.csproj.AssemblyReference.cache
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game_2d_ksatriyau.Form1.resources
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game_2d_ksatriyau.Properties.Resources.resources
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game 2d ksatriyau.csproj.GenerateResource.cache
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game 2d ksatriyau.csproj.CoreCompileInputs.cache
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game 2d ksatriyau.exe
+C:\Visual Comunity\Database satria\databasesatria\game 2d ksatriyau\obj\Debug\game 2d ksatriyau.pdb

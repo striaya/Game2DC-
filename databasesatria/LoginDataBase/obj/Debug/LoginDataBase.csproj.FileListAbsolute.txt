@@ -1,0 +1,10 @@
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\bin\Debug\LoginDataBase.exe.config
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\bin\Debug\LoginDataBase.exe
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\bin\Debug\LoginDataBase.pdb
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.csproj.AssemblyReference.cache
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.Form1.resources
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.Properties.Resources.resources
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.csproj.GenerateResource.cache
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.csproj.CoreCompileInputs.cache
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.exe
+C:\Visual Comunity\Database satria\databasesatria\LoginDataBase\obj\Debug\LoginDataBase.pdb

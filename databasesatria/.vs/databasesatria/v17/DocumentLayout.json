@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Visual Comunity\\Database satria\\databasesatria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|c:\\visual comunity\\database satria\\databasesatria\\game 2d ksatriyau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|solutionrelative:game 2d ksatriyau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|solutionrelative:game 2d ksatriyau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|solutionrelative:game 2d ksatriyau\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5277A3-5AE8-4E2E-930A-282A04C6C9A4}|game 2d ksatriyau\\game 2d ksatriyau.csproj|solutionrelative:game 2d ksatriyau\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\logindatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|solutionrelative:logindatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\logindatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|solutionrelative:logindatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\logindatabase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46F05AA5-8D37-4140-ABC3-ACA9ED5D8E0E}|LoginDataBase\\LoginDataBase.csproj|solutionrelative:logindatabase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F572E8-0C8C-4A19-94C1-79F1228883D0}|Menu DataBase\\Menu DataBase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\menu database\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{17F572E8-0C8C-4A19-94C1-79F1228883D0}|Menu DataBase\\Menu DataBase.csproj|solutionrelative:menu database\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|solutionrelative:databasesatria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|solutionrelative:databasesatria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F572E8-0C8C-4A19-94C1-79F1228883D0}|Menu DataBase\\Menu DataBase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\menu database\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F572E8-0C8C-4A19-94C1-79F1228883D0}|Menu DataBase\\Menu DataBase.csproj|solutionrelative:menu database\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336A12B5-5F69-45F1-9036-94E268003DD8}|databasesatria\\databasesatria.csproj|solutionrelative:databasesatria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}|tokodatabase\\tokodatabase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}|tokodatabase\\tokodatabase.csproj|solutionrelative:tokodatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}|tokodatabase\\tokodatabase.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D7D428D-36D2-4DA2-B5BA-882F6DEDABFE}|tokodatabase\\tokodatabase.csproj|solutionrelative:tokodatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|tokodatabase||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D501F61D-5DD2-470A-8BC2-715B4D2E180D}|Home Data Base\\Home Data Base.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\home data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D501F61D-5DD2-470A-8BC2-715B4D2E180D}|Home Data Base\\Home Data Base.csproj|solutionrelative:home data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D501F61D-5DD2-470A-8BC2-715B4D2E180D}|Home Data Base\\Home Data Base.csproj|C:\\Visual Comunity\\Database satria\\databasesatria\\home data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D501F61D-5DD2-470A-8BC2-715B4D2E180D}|Home Data Base\\Home Data Base.csproj|solutionrelative:home data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|databasesatria||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Form1.cs",
+              "RelativeDocumentMoniker": "game 2d ksatriyau\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Form1.cs [Design]",
+              "RelativeToolTip": "game 2d ksatriyau\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T05:55:44.013Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Items.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Items.cs",
+              "RelativeDocumentMoniker": "game 2d ksatriyau\\Items.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Items.cs",
+              "RelativeToolTip": "game 2d ksatriyau\\Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T09:47:48.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Form1.cs",
+              "RelativeDocumentMoniker": "game 2d ksatriyau\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Form1.cs",
+              "RelativeToolTip": "game 2d ksatriyau\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T06:04:34.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "LoginDataBase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Form1.cs [Design]",
+              "RelativeToolTip": "LoginDataBase\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T12:38:03.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "LoginDataBase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Form1.cs",
+              "RelativeToolTip": "LoginDataBase\\Form1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA5wFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T12:54:30.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Program.cs",
+              "RelativeDocumentMoniker": "game 2d ksatriyau\\Program.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\game 2d ksatriyau\\Program.cs",
+              "RelativeToolTip": "game 2d ksatriyau\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T01:33:54.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Program.cs",
+              "RelativeDocumentMoniker": "LoginDataBase\\Program.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\LoginDataBase\\Program.cs",
+              "RelativeToolTip": "LoginDataBase\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:18:50.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\Menu DataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "Menu DataBase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\Menu DataBase\\Form1.cs [Design]",
+              "RelativeToolTip": "Menu DataBase\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T01:52:47.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Form1.cs",
+              "RelativeDocumentMoniker": "databasesatria\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Form1.cs [Design]",
+              "RelativeToolTip": "databasesatria\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T08:35:11.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Program.cs",
+              "RelativeDocumentMoniker": "databasesatria\\Program.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Program.cs",
+              "RelativeToolTip": "databasesatria\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T02:42:00.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\Menu DataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "Menu DataBase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\Menu DataBase\\Form1.cs",
+              "RelativeToolTip": "Menu DataBase\\Form1.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T03:03:50.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\Form1.cs",
+              "RelativeDocumentMoniker": "tokodatabase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\Form1.cs [Design]",
+              "RelativeToolTip": "tokodatabase\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T02:52:49.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Form1.cs",
+              "RelativeDocumentMoniker": "databasesatria\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\Form1.cs",
+              "RelativeToolTip": "databasesatria\\Form1.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAADgv8cAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T08:39:21.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\Form1.cs",
+              "RelativeDocumentMoniker": "tokodatabase\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\Form1.cs",
+              "RelativeToolTip": "tokodatabase\\Form1.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAADgv6sAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T05:02:47.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "tokodatabase",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\tokodatabase.csproj",
+              "RelativeDocumentMoniker": "tokodatabase\\tokodatabase.csproj",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\tokodatabase\\tokodatabase.csproj",
+              "RelativeToolTip": "tokodatabase\\tokodatabase.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-25T02:52:54.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\Home Data Base\\Form1.cs",
+              "RelativeDocumentMoniker": "Home Data Base\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\Home Data Base\\Form1.cs",
+              "RelativeToolTip": "Home Data Base\\Form1.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:51:20.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\Home Data Base\\Form1.cs",
+              "RelativeDocumentMoniker": "Home Data Base\\Form1.cs",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\Home Data Base\\Form1.cs [Design]",
+              "RelativeToolTip": "Home Data Base\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T10:57:09.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "databasesatria",
+              "DocumentMoniker": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\databasesatria.csproj",
+              "RelativeDocumentMoniker": "databasesatria\\databasesatria.csproj",
+              "ToolTip": "C:\\Visual Comunity\\Database satria\\databasesatria\\databasesatria\\databasesatria.csproj",
+              "RelativeToolTip": "databasesatria\\databasesatria.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-24T08:35:30.166Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
